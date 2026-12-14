@@ -1,0 +1,22 @@
+import Erdos1111
+
+#print axioms Erdos1111.odd_girth_7_four_colorable
+#print axioms Erdos1111.odd_girth_ge9_four_colorable
+#print axioms Erdos1111.odd_girth_ge7_four_colorable
+#print axioms Erdos1111.odd_girth_ge7_or_bipartite_four_colorable
+#print axioms Erdos1111.one_vertex_C5_domination_five_colorable
+#print axioms Erdos1111.one_vertex_C5_domination_oddGirth7
+#print axioms Erdos1111.one_vertex_C5_domination_complete
+#print axioms Erdos1111.two_vertex_C5_domination_six_colorable
+#print axioms Erdos1111.two_vertex_C5_domination_oddGirth7
+#print axioms Erdos1111.two_vertex_C5_domination_complete
+#print axioms Erdos1111.domination_chromatic_bound
+#print axioms Erdos1111.bfs_layer_four_bipartite
+#print axioms Erdos1111.bfs_layer_three_vertex_cover
+#print axioms Erdos1111.bfs_layer_chromatic_bound
+#print axioms Erdos1111.M3C7_odd_girth_7
+#print axioms Erdos1111.M3C7_anti_C7_bipartite
+#print axioms Erdos1111.M3C7_no_anticomplete_odd_walks
+#print axioms Erdos1111.M3C7_four_colorable
+#print axioms Erdos1111.M3C7_not_three_colorable
+#print axioms Erdos1111.M3C7_kernel_refutation_ok
